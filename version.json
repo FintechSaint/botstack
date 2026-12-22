@@ -1,0 +1,11 @@
+{
+ "product": "BotStack",
+ "version": "1.0.0",
+ "released": "2026-12-21",
+ "terms_version": "1.0-draft",
+ "summary": "First release.",
+ "changes_url": "https://github.com/fintechsaint/botstack/releases",
+ "manifest_url": "https://fintechsaint.github.io/botstack/manifest.json",
+ "loosens_hard_limits": false,
+ "hard_limits_updatable": false
+}

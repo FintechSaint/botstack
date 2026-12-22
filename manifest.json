@@ -1,0 +1,415 @@
+{
+ "product": "BotStack",
+ "version": "1.0.0",
+ "released": "YYYY-MM-DD",
+ "terms_version": "1.0-draft",
+ "hard_limits_updatable": false,
+ "note": "Hard limits and the disclaimer gate are locked in the template and are never part of any hosted file.",
+ "files": [
+  {
+   "name": "getting-started",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "d4ce57a58fb7b53b8a2c75093414e6db9888ddff7095b9aae6102d179b297068",
+   "chars": 5366,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/getting-started.md"
+  },
+  {
+   "name": "starter-kit-about-me",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "fedf9de7d6f266a2c92e1216aadef7b98aad753a75d486029f1b863e38278867",
+   "chars": 4965,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-about-me.md"
+  },
+  {
+   "name": "starter-kit-building-bots",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "c94cea3ddc6b0178fa0a542bfc4cd78eec36e5994a2adeb645d3c1615e21f252",
+   "chars": 6903,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-building-bots.md"
+  },
+  {
+   "name": "starter-kit-career-resume",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "f09d88cafabcc87642b0025c9c6c9439aab6bb32e6469d80e1d41d0f83fbdd70",
+   "chars": 9661,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-career-resume.md"
+  },
+  {
+   "name": "starter-kit-chief-of-staff",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "ac43c42574f5e499d24ab5fdd84f8169c2913a1f441b2b6b8fdc6dc660e29e21",
+   "chars": 9923,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-chief-of-staff.md"
+  },
+  {
+   "name": "starter-kit-connectors-secrets",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "6421b20c4660a19774990801b7879bd5f59529d7990137ccca0ac4e9ee0f7491",
+   "chars": 2114,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-connectors-secrets.md"
+  },
+  {
+   "name": "starter-kit-context-builder",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "36a2f26942aed5747251e06b7a31384c0f0670eb55f475dcfa48edb94021a30d",
+   "chars": 9320,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-context-builder.md"
+  },
+  {
+   "name": "starter-kit-context-method",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "aeeb6bfd25df477173e61812ed6bf4c04e4106ad0935de66b28e822e22343df9",
+   "chars": 13502,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-context-method.md"
+  },
+  {
+   "name": "starter-kit-dashboard",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "3d3e4bf449187e45b9d7353a9c5cd6e40cc20102ea6d726a0c734871eacc8703",
+   "chars": 2670,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-dashboard.md"
+  },
+  {
+   "name": "starter-kit-dining-travel",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "8ce452925d2d2d41d437d2095efbdc45acf5df4c41a4caa29451cef9958c22ec",
+   "chars": 8632,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-dining-travel.md"
+  },
+  {
+   "name": "starter-kit-domain-research",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "d56c4d57010e970fb54df3c4f7c8eef88f00a2e23dbb64b94318212b43d314bf",
+   "chars": 1955,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-domain-research.md"
+  },
+  {
+   "name": "starter-kit-ease-of-use",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "30f51d0d82ce92c12ba6426509f379bbc3fcc631af1084d9bc99ebcc91f186a5",
+   "chars": 7108,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-ease-of-use.md"
+  },
+  {
+   "name": "starter-kit-explainers",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "4effb8278236766ee6a729db16b239dc6c908cacd52bdb0de3b1120eb8d10442",
+   "chars": 2601,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-explainers.md"
+  },
+  {
+   "name": "starter-kit-family-admin",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "c6bfc1aa799cd8f2d615af71883d2a00e94e17c33e09b2f40aa0077751c5b104",
+   "chars": 7754,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-family-admin.md"
+  },
+  {
+   "name": "starter-kit-feedback",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "c537e2fff8e8c1439b3b5a4d141717aac68d51b4861da80cfdbf7cc98f7e0738",
+   "chars": 1160,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-feedback.md"
+  },
+  {
+   "name": "starter-kit-gifts-occasions",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "b07659f6fb5f7a5b9c84966dead2eb0f97f6ba707c49800bf0607c390c43b138",
+   "chars": 7540,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-gifts-occasions.md"
+  },
+  {
+   "name": "starter-kit-health",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "8357f1f2e51e6dfa00d4869bdc6251ece2347c27bfd98d491ccf0d6546ba9c2d",
+   "chars": 10665,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-health.md"
+  },
+  {
+   "name": "starter-kit-home-maintenance",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "9c60253111a2b403ccd0b999fc3b67c5e6a46e9f2d8afb7f5e005d2cbc7aeb81",
+   "chars": 8159,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-home-maintenance.md"
+  },
+  {
+   "name": "starter-kit-kickstart",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "18a0a81175ebc5f2bdad0205bb57f1ab9c3d8f3db3548acf7ae559caaa9504db",
+   "chars": 1783,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-kickstart.md"
+  },
+  {
+   "name": "starter-kit-meals-groceries",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "aa5c0d3a5f115bf51f44320eacba389f153a67776439470a6729102db0326415",
+   "chars": 8208,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-meals-groceries.md"
+  },
+  {
+   "name": "starter-kit-monthly-update",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "e6ecf63aeaa98a6584eb85d84347d75bdbbbd1def53c60a7576b69db4b5cc91f",
+   "chars": 2960,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-monthly-update.md"
+  },
+  {
+   "name": "starter-kit-naming",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "14a721510e23123be48acbbc6636a29f000ebae0f37c3cc83a7199dd33290e67",
+   "chars": 1123,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-naming.md"
+  },
+  {
+   "name": "starter-kit-personal-finance",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "780d466b290d394e61e7a99ac1fdb1dd0e33537ca497a7997f004243e199dbc2",
+   "chars": 9669,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-personal-finance.md"
+  },
+  {
+   "name": "starter-kit-routines-usage",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "245f017c5256e7dd7e07debc43142a85d6dca4fcb230f6a97aefe406e9c50d50",
+   "chars": 2081,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-routines-usage.md"
+  },
+  {
+   "name": "starter-kit-shopping-research",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "748b43fbd86a704338a597cb6c7ad86fe086226ec1a1d9309ea89edf870df4bd",
+   "chars": 8167,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-shopping-research.md"
+  },
+  {
+   "name": "starter-kit-team-growth",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "831ec515af623d983615156691105135e0e300572c1415d4735813b0c0a2d178",
+   "chars": 5165,
+   "where": "template (also served for restore)",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-team-growth.md"
+  },
+  {
+   "name": "starter-kit-topic-watch",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "4189759da13509e31579838c3bf8b1c6c9288eb7638b583bf53959e5f69aea60",
+   "chars": 7195,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-topic-watch.md"
+  },
+  {
+   "name": "starter-kit-tutor",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "a72970e0d90af614f3250ecbb44467d3ff4f9921fb9aa88321712d1ccb2337b2",
+   "chars": 19058,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-tutor.md"
+  },
+  {
+   "name": "starter-kit-website-writing",
+   "kind": "skill",
+   "version": "1.0.0",
+   "sha256": "960ac14f4827233939a6aacd2822cfa1594519bfa36c7e634d3cac8b64625b4f",
+   "chars": 9539,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-website-writing.md"
+  },
+  {
+   "name": "career-resume",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "b64beef251e068cea200fb04bc3877efdb63931eff186d587a68e027566f40b5",
+   "chars": 2992,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/career-resume.md"
+  },
+  {
+   "name": "chief-of-staff",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "21e1e9b01073a9e9659a6fa703bd47aa05950dd60d5bde2afcf1e1086eda769a",
+   "chars": 3024,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/chief-of-staff.md"
+  },
+  {
+   "name": "context-builder",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "f43ac0ed6222d7d5470e5eb6a0b6ab815ad91311358ebf227570b1b0aecc02a7",
+   "chars": 2971,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/context-builder.md"
+  },
+  {
+   "name": "dining-travel",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "a384b6c77f065d6104772c1088535cddda010fb9ceb5b48ff10c9ea0c4c8a3fb",
+   "chars": 2911,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/dining-travel.md"
+  },
+  {
+   "name": "family-admin",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "318bfbe9294684eed33f61128cf0e300ae591f7baee6be8690d1c7b90d8e8943",
+   "chars": 2902,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/family-admin.md"
+  },
+  {
+   "name": "gifts-occasions",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "01c6894615aa89b33f9a49df2f92f2077a396d428652aaae70305a34249baa03",
+   "chars": 2949,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/gifts-occasions.md"
+  },
+  {
+   "name": "health",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "bc7e55023bc08744e9d88b34611f4c39c062f9f96345b46219fb15ee2f44b87a",
+   "chars": 2918,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/health.md"
+  },
+  {
+   "name": "home-maintenance",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "7dfc0d18dd1ed7c93f3eeb0cf02499dd60aee261ee1381caf59d4923d421ade4",
+   "chars": 2796,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/home-maintenance.md"
+  },
+  {
+   "name": "meals-groceries",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "25bfa1c237fd6bb196e93eb6ba34ef5bd150be964ba9c5ecfa392e2724ad97bd",
+   "chars": 2841,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/meals-groceries.md"
+  },
+  {
+   "name": "personal-finance",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "330814de002b2f958d6613922499c9aa9ec52a685ebf5f2b8f7011197a22349c",
+   "chars": 2912,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/personal-finance.md"
+  },
+  {
+   "name": "shopping-research",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "d5327438a85786e1903a2607ffaed6cf6d0a9fb79fdb78bc9c9a9b85e3ea6bf7",
+   "chars": 2818,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/shopping-research.md"
+  },
+  {
+   "name": "topic-watch",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "2f7172902ed6381004cd214838bf70fcaef1dfaba8526c0fdbc24e80fb68f4e2",
+   "chars": 2694,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/topic-watch.md"
+  },
+  {
+   "name": "tutor",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "72dd86ebd4df50b68c2248eda7b744b94ee841a5b648def30e66701c9cd2ac4d",
+   "chars": 2979,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/tutor.md"
+  },
+  {
+   "name": "website-writing",
+   "kind": "profile-body",
+   "version": "1.0.0",
+   "sha256": "7e73b541db5f45e0effb5e1d43a4fc0dddc2cf88a537f7354a94ec5a50f537e0",
+   "chars": 2829,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/profiles/website-writing.md"
+  },
+  {
+   "name": "catalog",
+   "kind": "reference",
+   "version": "1.0.0",
+   "sha256": "7efe05900b3f8ed940cbedb412ba0c3dd35628e2fc51da04f47d8bbccec92741",
+   "chars": 16964,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/catalog.md"
+  },
+  {
+   "name": "disclaimer",
+   "kind": "reference",
+   "version": "1.0.0",
+   "sha256": "b36ec40ae8d59fdf7f2d52ad6d8436881aa528b42e442d7e1afa91ee8df358e0",
+   "chars": 677,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/disclaimer.md"
+  }
+ ]
+}
