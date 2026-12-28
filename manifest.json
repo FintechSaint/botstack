@@ -91,8 +91,8 @@
    "name": "starter-kit-dining-travel",
    "kind": "skill",
    "version": "1.0.0",
-   "sha256": "8ce452925d2d2d41d437d2095efbdc45acf5df4c41a4caa29451cef9958c22ec",
-   "chars": 8632,
+   "sha256": "32179e29f54b299588bb9753caf60f834a6cd59faccfbc758c744a3815081469",
+   "chars": 9798,
    "where": "hosted",
    "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-dining-travel.md"
   },
@@ -208,8 +208,8 @@
    "name": "starter-kit-personal-finance",
    "kind": "skill",
    "version": "1.0.0",
-   "sha256": "780d466b290d394e61e7a99ac1fdb1dd0e33537ca497a7997f004243e199dbc2",
-   "chars": 9669,
+   "sha256": "b8fec86739f40a634e8a5f8eee79628fdc2aa03e9ded5647e471ccdae7ea2850",
+   "chars": 10909,
    "where": "hosted",
    "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-personal-finance.md"
   },
@@ -298,7 +298,7 @@
    "name": "dining-travel",
    "kind": "profile-body",
    "version": "1.0.0",
-   "sha256": "a384b6c77f065d6104772c1088535cddda010fb9ceb5b48ff10c9ea0c4c8a3fb",
+   "sha256": "3ab03a47740337bd246e695e8921db2084e91dae9d6cee1623455f74f0632a78",
    "chars": 2911,
    "where": "hosted",
    "url": "https://fintechsaint.github.io/botstack/profiles/dining-travel.md"
@@ -352,7 +352,7 @@
    "name": "personal-finance",
    "kind": "profile-body",
    "version": "1.0.0",
-   "sha256": "330814de002b2f958d6613922499c9aa9ec52a685ebf5f2b8f7011197a22349c",
+   "sha256": "232cac4c3c1d2fe750dca27f83707ce1b05715799a210e81ebff0b586ba2044f",
    "chars": 2912,
    "where": "hosted",
    "url": "https://fintechsaint.github.io/botstack/profiles/personal-finance.md"
@@ -397,8 +397,8 @@
    "name": "loyalty-rewards-engine",
    "kind": "reference",
    "version": "1.0.0",
-   "sha256": "f84da7224563233b88866ad92390d724c4a8d157966a63d9f5aa2911462f4470",
-   "chars": 14498,
+   "sha256": "9f0a83680ece00a9b26d27e77b85fd5d1cac2c6c3b19e6bdc0a4926ad2f6064c",
+   "chars": 14599,
    "where": "hosted",
    "url": "https://fintechsaint.github.io/botstack/loyalty-rewards-engine.md"
   },
@@ -406,8 +406,8 @@
    "name": "catalog",
    "kind": "reference",
    "version": "1.0.0",
-   "sha256": "f5fb1103a54cc35c3f24e14d92af37e7ffdea32a2e04b8c7ff02e39cf5236023",
-   "chars": 17871,
+   "sha256": "2f9492933b348b705889794b8d0dd537c9191210befa4ea6cddee0b3294a0d5a",
+   "chars": 17972,
    "where": "hosted",
    "url": "https://fintechsaint.github.io/botstack/catalog.md"
   },
