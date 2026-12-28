@@ -25,4 +25,4 @@ starter-kit-about-me | 1.0.0 | fedf9de7d6f266a2c92e1216aadef7b98aad753a75d486029
 starter-kit-connectors-secrets | 1.0.0 | 6421b20c4660a19774990801b7879bd5f59529d7990137ccca0ac4e9ee0f7491
 starter-kit-routines-usage | 1.0.0 | 245f017c5256e7dd7e07debc43142a85d6dca4fcb230f6a97aefe406e9c50d50
 starter-kit-team-growth | 1.0.0 | 831ec515af623d983615156691105135e0e300572c1415d4735813b0c0a2d178
-starter-kit-dining-travel | 1.0.0 | 8ce452925d2d2d41d437d2095efbdc45acf5df4c41a4caa29451cef9958c22ec
+starter-kit-dining-travel | 1.0.0 | 32179e29f54b299588bb9753caf60f834a6cd59faccfbc758c744a3815081469
