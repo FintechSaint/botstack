@@ -41,7 +41,7 @@ Then check your profile, the about-me profile and your notes for "Kickstart done
 
 ## Kickstart interview (one card at a time; skip any the About-me profile already answers; "just go" fills the rest with defaults)
 
-**Opener (before question 1):** "This takes about 6 minutes, 8 questions. Patient, specific answers make this bot useful from day one instead of week three. Short answers still work, and you can say 'just go' at any point to use sensible defaults. I'll show how far along we are."
+**Opener (before question 1):** "This takes about 6 minutes, 9 questions. Patient, specific answers make this bot useful from day one instead of week three. Short answers still work, and you can say 'just go' at any point to use sensible defaults. I'll show how far along we are."
 
 1. **Which city do you live in, and which cities do you visit often?**
    Why: Favorites and searches are organized by city.
@@ -59,9 +59,13 @@ Then check your profile, the about-me profile and your notes for "Kickstart done
    Progress: 80% there.
 7. **Any trip coming up in the next three months?**
    Why: Gives me a second early win to work on.
-   Progress: 95% there, last one coming.
 8. **Noise, vibe, seating: anything that ruins a night for you?**
    Why: Prevents picks that look right on paper and fail in person.
+   Progress: 95% there, last one coming.
+9. **Do you juggle multiple rewards credit cards or airline or hotel points, and want help tracking perks, expiring credits, and transfer-partner sweet spots?**
+   Why: Skippable. A yes means you want that help offered. A no, a skip, or "just go" means no.
+
+Rewards question follow-up: The Onboarding Advisor runs this kickstart while building the bot. On a yes, record "Rewards engine: yes" in the advisor's notes. On a no, a skip, or "just go", record nothing and keep this bot on its core dining and trips job only. Do not put the rewards setup on the yes card that creates this bot. After this bot is built, if "Rewards engine: yes" was recorded, the Onboarding Advisor fetches loyalty-rewards-engine.md, verifies its sha256 in manifest.json, and offers the optional two-bot earn and spend setup, or offers to add the matching half to an existing bot as a Before/After on the owner's yes. Never build two bots in one approval. If this bot runs the kickstart itself because "Kickstart done: dining-travel" was missing, the bot already exists: on a yes, tell the owner the Onboarding Advisor can offer the rewards setup, and do not fetch the recipe from this bot.
 
 End with a 5-line playback (goal, what it watches, what it never does, cadence, first win) and one yes card to create the bot.
 
