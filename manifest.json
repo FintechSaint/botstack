@@ -394,11 +394,20 @@
    "url": "https://fintechsaint.github.io/botstack/profiles/website-writing.md"
   },
   {
+   "name": "loyalty-rewards-engine",
+   "kind": "reference",
+   "version": "1.0.0",
+   "sha256": "f84da7224563233b88866ad92390d724c4a8d157966a63d9f5aa2911462f4470",
+   "chars": 14498,
+   "where": "hosted",
+   "url": "https://fintechsaint.github.io/botstack/loyalty-rewards-engine.md"
+  },
+  {
    "name": "catalog",
    "kind": "reference",
    "version": "1.0.0",
-   "sha256": "7efe05900b3f8ed940cbedb412ba0c3dd35628e2fc51da04f47d8bbccec92741",
-   "chars": 16964,
+   "sha256": "f5fb1103a54cc35c3f24e14d92af37e7ffdea32a2e04b8c7ff02e39cf5236023",
+   "chars": 17871,
    "where": "hosted",
    "url": "https://fintechsaint.github.io/botstack/catalog.md"
   },
