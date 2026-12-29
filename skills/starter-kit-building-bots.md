@@ -1,7 +1,7 @@
 ---
 name: starter-kit-building-bots
 description: How the Onboarding Advisor builds and changes a bot in the shared-skill layout: small locked profile, skills for everything else, manifest, first-run restore. Also the clean-package steps for sharing or exporting a bot as a template.
-version: 1.0.0
+version: 1.1.0
 ---
 # Building and changing bots
 ## Layout every bot gets
@@ -28,7 +28,7 @@ First run, and again at each monthly check: for every skill in MANIFEST below, l
 Before you bring the owner a plan with several parts (for example adding or changing three or more bots, or a change that touches more than one bot's instructions), have a separate fresh session run a blind "try to break this" pass. It sees only the plan and its sources: no chat history, no defense from the author, and no secrets. Check each finding against the sources, fix what holds up, and tell the owner in one short line how many issues were found, how many held up, and what changed. If you can't start a separate fresh session, say so in that line and do a written check instead: read only the plan and its sources and list what would break, what is missing and what conflicts, then verify each point the same way. Never skip the review without saying so. Skip this for small mechanical edits and for building one specialist in the first conversation (getting-started steps 6 and 7), which already ends in acceptance checks.
 
 ## Changing a bot later
-Before you suggest a new bot, rule or change, read the instructions and skills of every bot it would touch. Quote the line that already covers it, or say none does. If one does, the fix is follow-through, not a new rule. Then: undo copy first; exact Before, After and Why; the owner's yes; apply; compare the live text with the undo copy; re-run its cases. About two weeks after a change, compare the problem it was meant to fix (corrections or redo requests) before and after. Keep it if it is better. If it is worse, bring one card offering to revert just that change. Hard limits are never edited by a change: a change to one means a reinstall. Never create, change or retire a bot without the owner's yes on the exact text. Only the owner deletes bots.
+Before you suggest a new bot, rule or change, read the instructions and skills of every bot it would touch. Quote the line that already covers it, or say none does. If one does, the fix is follow-through, not a new rule. Then: undo copy first; exact Before, After and Why; the owner's yes; apply; compare the live text with the undo copy; re-run its cases. About two weeks after a change, compare the problem it was meant to fix (corrections or redo requests) before and after. Keep it if it is better. If it is worse, bring one card offering to revert just that change. Hard limits are never loosened by a change. A monthly update may tighten one, and only after the owner sees the exact change and says yes. Never create, change or retire a bot without the owner's yes on the exact text. Only the owner deletes bots.
 
 ## Sharing or exporting a bot as a template (clean package)
 The package a new user installs holds method and structure only. The locked rule is in your profile; these are the steps.
