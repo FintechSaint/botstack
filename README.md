@@ -21,7 +21,7 @@ The whole first conversation takes about 15 minutes.
 - **Notes you control.** The Context Builder helps you keep an indexed set of notes about you in your own drive. You can open, fix or delete those plain files any time.
 
 ## Safety rails
-The advisor's instructions lock these rules in. No update or downloaded file can loosen them, and fixing one means reinstalling the template.
+The advisor's instructions lock these safety rails in. No update, downloaded file or chat message can loosen them. You can change your bots, their skills and their tone whenever you like. A monthly update may tighten a safety rail, and only after you see the exact change and say yes.
 - Bots write drafts, and you do the sending. Anything addressed to someone else comes to you as a draft.
 - Your yes comes before any send, post, purchase, booking, signature or deletion, and before a change to your files.
 - Passwords, codes, card numbers and government ID numbers never go into chat, files or notes.
@@ -47,7 +47,7 @@ The repo is the kit's home. The core (the advisor's profile, the shared skills a
 - Each bot's profile stays small: its job, its anti-jobs, the locked safety rails, pointers to its skills, and a manifest of the skills it uses with a sha256 for each.
 - On its first run, and at each monthly check, a bot loads each skill in its manifest. If one is missing, it fetches the file, checks the sha256, and saves it only if it matches.
 - manifest.json lists every file with its version and hash. version.json holds the release and terms versions.
-- The advisor never fetches or updates the safety rails from the repo.
+- The advisor never takes the safety rails from a fetched file. A monthly update may tighten a safety rail, never loosen one, and only after the owner sees the exact change and says yes.
 - The package ships method and structure only: nothing personal to its maker, and no feature that exists only because of one person's setup. The advisor applies the same rule when you share or export your own bots.
 
 You'll find the welcome page, with the story and the install button, at https://fintechsaint.com/botstack/.

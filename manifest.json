@@ -1,10 +1,10 @@
 {
  "product": "BotStack",
- "version": "1.0.0",
- "released": "YYYY-MM-DD",
+ "version": "1.1.0",
+ "released": "2026-12-29",
  "terms_version": "1.0-draft",
- "hard_limits_updatable": false,
- "note": "Hard limits and the disclaimer gate are locked in the template and are never part of any hosted file.",
+ "hard_limits_updatable": "tighten_only",
+ "note": "Hard limits and the disclaimer gate are locked in the template against loosening and are never supplied by a hosted file. A monthly release may propose a stricter hard limit in its what-changed notes; the advisor shows it on the yes card marked as a safety-rail change and applies it only on the owner's yes.",
  "files": [
   {
    "name": "getting-started",
@@ -27,9 +27,9 @@
   {
    "name": "starter-kit-building-bots",
    "kind": "skill",
-   "version": "1.0.0",
-   "sha256": "c94cea3ddc6b0178fa0a542bfc4cd78eec36e5994a2adeb645d3c1615e21f252",
-   "chars": 6903,
+   "version": "1.1.0",
+   "sha256": "82072e3a5ce6cc8a22b48d4d772254eee6736758ce59c81514429891bb67600b",
+   "chars": 6965,
    "where": "template (also served for restore)",
    "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-building-bots.md"
   },
@@ -189,9 +189,9 @@
   {
    "name": "starter-kit-monthly-update",
    "kind": "skill",
-   "version": "1.0.0",
-   "sha256": "e6ecf63aeaa98a6584eb85d84347d75bdbbbd1def53c60a7576b69db4b5cc91f",
-   "chars": 2960,
+   "version": "1.1.0",
+   "sha256": "2e1349d310d1c2ea985f8513a2fd5b6836c1a9de2dd1a89130e555b43df9481f",
+   "chars": 3751,
    "where": "template (also served for restore)",
    "url": "https://fintechsaint.github.io/botstack/skills/starter-kit-monthly-update.md"
   },
