@@ -1,9 +1,9 @@
 {
  "product": "BotStack",
- "version": "1.1.0",
- "released": "2026-12-29",
+ "version": "1.2.0",
+ "released": "2026-12-31",
  "terms_version": "1.0-draft",
- "summary": "Monthly updates may now offer a stricter safety rule, applied only after you approve the exact change. No update can loosen one.",
+ "summary": "12 of the 14 starter bots now come with their own researched expertise file. The advisor adds it when it sets up the bot, and monthly updates keep it current.",
  "changes_url": "https://github.com/fintechsaint/botstack/releases",
  "manifest_url": "https://fintechsaint.github.io/botstack/manifest.json",
  "loosens_hard_limits": false,

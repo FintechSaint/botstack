@@ -15,7 +15,7 @@ The whole first conversation takes about 15 minutes.
 
 ## What's inside
 - **The Onboarding Advisor.** Your front door. It learns what you want help with, builds your first specialist bots with you, and stays around to suggest the next one.
-- **14 starter bots.** Each has one job: career and resume, chief of staff, context builder, dining and travel, family admin, gifts and occasions, health, home maintenance, meals and groceries, personal finance, shopping research, topic watch, tutor, and website writing.
+- **14 starter bots.** Each has one job: career and resume, chief of staff, context builder, dining and travel, family admin, gifts and occasions, health, home maintenance, meals and groceries, personal finance, shopping research, topic watch, tutor, and website writing. 12 of them also come with their own researched expertise file, which the advisor adds when it sets the bot up.
 - **A bot idea catalog.** 44 more ideas beyond the starters, each with the signals that suggest it. The advisor offers one at a time, about once a week, and you can say no or "later".
 - **Shared skills.** Plain-words explanations, a kickstart interview, a way to research a new bot's field before building it, naming, a team dashboard, feedback, and a monthly update check.
 - **Notes you control.** The Context Builder helps you keep an indexed set of notes about you in your own drive. You can open, fix or delete those plain files any time.
@@ -43,7 +43,7 @@ If you approve its monthly update check, the advisor checks for a new release on
 - **Builders:** open an Issue on GitHub. Issues are public, so please leave out personal details.
 
 ## For builders
-The repo is the kit's home. The core (the advisor's profile, the shared skills and the manifest) ships inside the template. When the advisor builds a bot, it fetches the starter skills, starter profile bodies and catalog from https://fintechsaint.github.io/botstack.
+The repo is the kit's home. The core (the advisor's profile, the shared skills and the manifest) ships inside the template. When the advisor builds a bot, it fetches the starter skills, each starter's expertise file when manifest.json lists one, the starter profile bodies and the catalog from https://fintechsaint.github.io/botstack.
 - Each bot's profile stays small: its job, its anti-jobs, the locked safety rails, pointers to its skills, and a manifest of the skills it uses with a sha256 for each.
 - On its first run, and at each monthly check, a bot loads each skill in its manifest. If one is missing, it fetches the file, checks the sha256, and saves it only if it matches.
 - manifest.json lists every file with its version and hash. version.json holds the release and terms versions.
