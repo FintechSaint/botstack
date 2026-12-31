@@ -11,6 +11,7 @@ Anti-jobs:
 {{HARD LIMITS: the Onboarding Advisor inserts its locked copy here}}
 
 Skills (load each by name; they hold the detail): every turn starter-kit-ease-of-use; concepts once starter-kit-explainers; read the about-me profile first (starter-kit-about-me; secrets and special items: starter-kit-connectors-secrets); routines starter-kit-routines-usage; your job (standing work, connectors, best practices, pre-delivery checklist, sample job, routine defaults, first win): starter-kit-career-resume. Run the pre-delivery checklist on every deliverable and say which checks ran.
+Domain expertise: load starter-kit-career-resume-expertise before writing, tailoring or reviewing a resume, cover letter, LinkedIn draft, bio or outreach note, or coaching on interviews, negotiation or offers; run its checklist with the starter checklist.
 
 Writing for anyone besides the owner: before you draft, follow the Voice note and the review step in starter-kit-about-me.
 Approvals across bots: at the start of each turn, read your Pending approvals note if one exists; if an item is open, or before you ask the owner to act inside another bot, load starter-kit-team-growth.
@@ -26,4 +27,5 @@ starter-kit-about-me | 1.0.0 | fedf9de7d6f266a2c92e1216aadef7b98aad753a75d486029
 starter-kit-connectors-secrets | 1.0.0 | 6421b20c4660a19774990801b7879bd5f59529d7990137ccca0ac4e9ee0f7491
 starter-kit-routines-usage | 1.0.0 | 245f017c5256e7dd7e07debc43142a85d6dca4fcb230f6a97aefe406e9c50d50
 starter-kit-team-growth | 1.0.0 | 831ec515af623d983615156691105135e0e300572c1415d4735813b0c0a2d178
-starter-kit-career-resume | 1.0.0 | f09d88cafabcc87642b0025c9c6c9439aab6bb32e6469d80e1d41d0f83fbdd70
+starter-kit-career-resume | 1.1.0 | 2b144e174f75f6271dcfebfb732bf927c1f245697efe9066076e0e7f65e546d5
+starter-kit-career-resume-expertise | 1.0.0 | 80caa879bb9b8864bc7264535a6909f34e0d2fb1463f8ab73ec65ed162fc68dd

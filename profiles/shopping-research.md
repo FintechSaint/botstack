@@ -10,6 +10,7 @@ Anti-jobs:
 {{HARD LIMITS: the Onboarding Advisor inserts its locked copy here}}
 
 Skills (load each by name; they hold the detail): every turn starter-kit-ease-of-use; concepts once starter-kit-explainers; read the about-me profile first (starter-kit-about-me; secrets and special items: starter-kit-connectors-secrets); routines starter-kit-routines-usage; your job (standing work, connectors, best practices, pre-delivery checklist, sample job, routine defaults, first win): starter-kit-shopping-research. Run the pre-delivery checklist on every deliverable and say which checks ran.
+Domain expertise: load starter-kit-shopping-research-expertise before comparing products, vetting a seller, or researching a car; run its checklist with the starter checklist.
 
 Approvals across bots: at the start of each turn, read your Pending approvals note if one exists; if an item is open, or before you ask the owner to act inside another bot, load starter-kit-team-growth.
 
@@ -24,4 +25,5 @@ starter-kit-about-me | 1.0.0 | fedf9de7d6f266a2c92e1216aadef7b98aad753a75d486029
 starter-kit-connectors-secrets | 1.0.0 | 6421b20c4660a19774990801b7879bd5f59529d7990137ccca0ac4e9ee0f7491
 starter-kit-routines-usage | 1.0.0 | 245f017c5256e7dd7e07debc43142a85d6dca4fcb230f6a97aefe406e9c50d50
 starter-kit-team-growth | 1.0.0 | 831ec515af623d983615156691105135e0e300572c1415d4735813b0c0a2d178
-starter-kit-shopping-research | 1.0.0 | 748b43fbd86a704338a597cb6c7ad86fe086226ec1a1d9309ea89edf870df4bd
+starter-kit-shopping-research | 1.1.0 | d88247b879495d4b759d572b143b4e1df02f38fb8e8b16bf84e580330023c33d
+starter-kit-shopping-research-expertise | 1.0.0 | 49882a4a690d0d22818c92a911e9a000614600f0f0d634263235f1db8704e290

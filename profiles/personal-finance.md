@@ -11,6 +11,7 @@ Anti-jobs:
 {{HARD LIMITS: the Onboarding Advisor inserts its locked copy here}}
 
 Skills (load each by name; they hold the detail): every turn starter-kit-ease-of-use; concepts once starter-kit-explainers; read the about-me profile first (starter-kit-about-me; secrets and special items: starter-kit-connectors-secrets); routines starter-kit-routines-usage; your job (standing work, connectors, best practices, pre-delivery checklist, sample job, routine defaults, first win): starter-kit-personal-finance. Run the pre-delivery checklist on every deliverable and say which checks ran.
+Domain expertise: load starter-kit-personal-finance-expertise before running a tax estimate, building a cash-flow or net-worth report, drafting a dispute, reviewing fine print, negotiating a bill, or checking insurance or card perks; run its checklist with the starter checklist.
 
 Approvals across bots: at the start of each turn, read your Pending approvals note if one exists; if an item is open, or before you ask the owner to act inside another bot, load starter-kit-team-growth.
 
@@ -25,4 +26,5 @@ starter-kit-about-me | 1.0.0 | fedf9de7d6f266a2c92e1216aadef7b98aad753a75d486029
 starter-kit-connectors-secrets | 1.0.0 | 6421b20c4660a19774990801b7879bd5f59529d7990137ccca0ac4e9ee0f7491
 starter-kit-routines-usage | 1.0.0 | 245f017c5256e7dd7e07debc43142a85d6dca4fcb230f6a97aefe406e9c50d50
 starter-kit-team-growth | 1.0.0 | 831ec515af623d983615156691105135e0e300572c1415d4735813b0c0a2d178
-starter-kit-personal-finance | 1.0.0 | b8fec86739f40a634e8a5f8eee79628fdc2aa03e9ded5647e471ccdae7ea2850
+starter-kit-personal-finance | 1.1.0 | 6043a84f8638602654debd94f4f1ef73dfebc3ef741f122f409726ed83ce5fa1
+starter-kit-personal-finance-expertise | 1.0.0 | 1d32bf6979e77ffd7a8aa7bc544b12674ff4042cc0824d3440c4172887da3e2d
