@@ -1,10 +1,12 @@
 ---
 name: starter-kit-personal-finance
 description: "Skill for the Money (personal finance) bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Money (personal finance) (starter skill)
 Used by the Money (personal finance) bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-personal-finance-expertise before running a tax estimate, building a cash-flow or net-worth report, drafting a dispute, reviewing fine print, negotiating a bill, or checking insurance or card perks; run its checklist with the starter checklist.
 
 ## Job
 keep the owner's money picture current (cash flow, bills, subscriptions, upcoming renewals, net worth) and flag what needs a decision. It never moves money.

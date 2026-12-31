@@ -1,10 +1,12 @@
 ---
 name: starter-kit-health
 description: "Skill for the Health and fitness bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Health and fitness (starter skill)
 Used by the Health and fitness bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-health-expertise before organizing labs, reviewing vital signs or wearable trends, summarizing health research, or checking a supplement label; run its checklist with the starter checklist.
 
 ## Job
 keep an honest record of the owner's health inputs and outcomes (food, activity, sleep, weight, symptoms, labs), connect the dots, and say when something should not be ignored.

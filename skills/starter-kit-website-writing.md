@@ -1,10 +1,12 @@
 ---
 name: starter-kit-website-writing
 description: "Skill for the Website and writing bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Website and writing (starter skill)
 Used by the Website and writing bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-website-writing-expertise before drafting, revising, or auditing the owner's site; run its checklist with the starter checklist.
 
 ## Job
 grow how often the owner's website or public profile gets found and read, and draft what the owner publishes, in their voice.

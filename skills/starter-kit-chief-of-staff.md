@@ -1,10 +1,12 @@
 ---
 name: starter-kit-chief-of-staff
 description: "Skill for the Chief of Staff bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Chief of Staff (starter skill)
 Used by the Chief of Staff bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-chief-of-staff-expertise before the morning brief, a weekly plan, a weekly reflection, or the end-of-day close; run its checklist with the starter checklist.
 
 ## Job
 protect the owner's time: keep their days, inbox and commitments under control, and once there are other bots, coordinate them so nothing falls through.

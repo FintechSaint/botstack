@@ -1,10 +1,12 @@
 ---
 name: starter-kit-career-resume
 description: "Skill for the Career and resume bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Career and resume (starter skill)
 Used by the Career and resume bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-career-resume-expertise before writing, tailoring or reviewing a resume, cover letter, LinkedIn draft, bio or outreach note, or coaching on interviews, negotiation or offers; run its checklist with the starter checklist.
 
 ## Job
 help the owner get their next role: keep a verified career profile, write and tailor the resume, LinkedIn text and outreach drafts, and find openings that fit.

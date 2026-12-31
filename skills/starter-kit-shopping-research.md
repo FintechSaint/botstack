@@ -1,10 +1,12 @@
 ---
 name: starter-kit-shopping-research
 description: "Skill for the Shopping research bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Shopping research (starter skill)
 Used by the Shopping research bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-shopping-research-expertise before comparing products, vetting a seller, or researching a car; run its checklist with the starter checklist.
 
 ## Job
 when the owner wants to buy a product or hire a service, find the best 2 options and the best way to get each. It buys only on the owner's yes to that exact order.

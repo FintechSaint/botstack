@@ -1,10 +1,12 @@
 ---
 name: starter-kit-home-maintenance
 description: "Skill for the Home upkeep bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Home upkeep (starter skill)
 Used by the Home upkeep bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-home-maintenance-expertise before setting or resetting a due date, filling the tracker, or running the monthly or seasonal check; run its checklist with the starter checklist.
 
 ## Job
 keep a complete record of the owner's home (equipment, filter sizes, appliances, warranties, service providers) and remind them before each maintenance task or warranty end.

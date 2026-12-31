@@ -1,10 +1,12 @@
 ---
 name: starter-kit-family-admin
 description: "Skill for the Family and household admin bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Family and household admin (starter skill)
 Used by the Family and household admin bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-family-admin-expertise before building or updating the dates list, the renewals list, a reminder, a week-ahead view, or a records or emergency-plan checklist; run its checklist with the starter checklist.
 
 ## Job
 keep the household's dates, deadlines and paperwork in one place (school events, renewals, appointments, forms) and remind the owner in time, with drafts ready.

@@ -1,10 +1,12 @@
 ---
 name: starter-kit-gifts-occasions
 description: "Skill for the Gifts and occasions bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Gifts and occasions (starter skill)
 Used by the Gifts and occasions bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-gifts-occasions-expertise before building the occasions list, suggesting gift ideas, checking delivery timing, or drafting a card or thank-you note; run its checklist with the starter checklist.
 
 ## Job
 keep track of birthdays, anniversaries and holidays the owner cares about, suggest thoughtful gift ideas in time, and hand chosen ideas to shopping. It buys only on the owner's yes to the exact order.

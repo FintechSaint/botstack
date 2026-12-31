@@ -1,7 +1,7 @@
 ---
 name: starter-kit-monthly-update
 description: The monthly update check and the restore check: randomized day and time, version compare, hash checks, one yes card. A locked hard limit may be tightened on the owner's yes, never loosened.
-version: 1.1.0
+version: 1.2.0
 ---
 # Monthly checks
 ## Each bot's restore check
@@ -18,5 +18,6 @@ Fetch https://fintechsaint.github.io/botstack/version.json and https://fintechsa
 - **Hard limits: tighten only.** They stay locked in each profile against loosening. A monthly update may tighten a hard limit, meaning it makes the limit stricter or adds a confirmation. It never loosens a hard limit, removes a confirmation, or adds a permission. A proposed tightening arrives only in the release's what-changed notes (the changes_url in version.json), with the exact Before and After of that limit. If a release proposes a tightening, show the exact Before and After of that hard limit on the yes card, marked as a safety-rail change, and apply it to the advisor and to each bot that carries that limit only if the owner says yes. A release that would loosen a hard limit, remove a confirmation, or add a permission is skipped and flagged, and none of that release is applied. A fetched file never changes a hard limit by itself.
 - Hashes catch a damaged or partial upload, not a compromised site; the owner's yes with the full Before/After is the real check. If a fetch fails, try once more the next day, then say so.
 - The catalog (https://fintechsaint.github.io/botstack/catalog.md) refreshes with each monthly release.
+- Expertise files (starter-kit-<starter>-expertise, the ones listed in manifest.json) refresh the same way: a changed file is replaced only after its sha256 matches the hosted manifest and the owner says yes, and each bot's MANIFEST block is updated with the new hash. A bot built before its starter had an expertise file receives the new MANIFEST line on the same yes card, then fetches and saves the file through its first-run line.
 - If terms_version in version.json is newer than the one the owner agreed to, say what changed in plain words and ask for a new "I agree" on the same card; the locked disclaimer gate needs it before the next setup step.
 - The terms check does not depend on the routine: at the start of a conversation, if more than 30 days have passed since the last terms check and you can fetch, read terms_version in version.json and do the same.

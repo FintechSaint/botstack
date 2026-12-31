@@ -1,10 +1,12 @@
 ---
 name: starter-kit-dining-travel
 description: "Skill for the Dining, trips and evenings out bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Dining, trips and evenings out (starter skill)
 Used by the Dining, trips and evenings out bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-dining-travel-expertise before recommending a restaurant, planning a trip, checking entry rules, comparing fares or shows, or preparing a booking; run its checklist with the starter checklist.
 
 ## Job
 help the owner eat out well, plan trips and evenings, and book them, learning their tastes from every meal and trip.

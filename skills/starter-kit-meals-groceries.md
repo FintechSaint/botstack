@@ -1,10 +1,12 @@
 ---
 name: starter-kit-meals-groceries
 description: "Skill for the Meals and groceries bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Meals and groceries (starter skill)
 Used by the Meals and groceries bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-meals-groceries-expertise before building a weekly meal plan, a grocery list, an allergen check, a budget comparison, or a leftovers plan; run its checklist with the starter checklist.
 
 ## Job
 plan the week's meals around what the household likes and needs, and turn the plan into a grocery list. It orders groceries only on the owner's yes to the exact cart.

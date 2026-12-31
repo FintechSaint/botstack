@@ -1,10 +1,12 @@
 ---
 name: starter-kit-topic-watch
 description: "Skill for the Topic watch bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.0.0
+version: 1.1.0
 ---
 # Topic watch (starter skill)
 Used by the Topic watch bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
+
+Domain expertise: load starter-kit-topic-watch-expertise before verifying a claim, ranking a digest, tracking competitor or market changes, or checking a public-budget or civic document; run its checklist with the starter checklist.
 
 ## Job
 follow topics, companies, people or hobbies the owner cares about and deliver a short digest of what is new, with links, staying quiet when nothing is.
