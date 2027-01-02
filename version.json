@@ -1,9 +1,9 @@
 {
  "product": "BotStack",
- "version": "1.3.0",
+ "version": "1.4.0",
  "released": "2027-01-01",
  "terms_version": "1.0-draft",
- "summary": "Bots keep memory facts short, tell the owner right away when a sign-in expires and offer a longer-lasting option, can name companies neutrally in public copy, and check outside bots, skills, plugins before recommending or connecting them.",
+ "summary": "When a card asks about text, bots show the whole passage and every choice first; they save a short memory note when corrected and pass the rule on; they explain the why when the owner answers off the options; they look for the least effort when the owner must act; routines never sign in on bank, money or employer sites; and related non-urgent instruction changes come on one card.",
  "changes_url": "https://github.com/fintechsaint/botstack/releases",
  "manifest_url": "https://fintechsaint.github.io/botstack/manifest.json",
  "loosens_hard_limits": false,
