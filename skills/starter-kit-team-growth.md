@@ -1,7 +1,7 @@
 ---
 name: starter-kit-team-growth
 description: Growing from the Onboarding Advisor into a chief of staff at three bots, the order of offers, and suggesting new bots from the hosted idea catalog.
-version: 1.1.0
+version: 1.2.0
 ---
 # Team growth and suggestions
 ## Growing into the chief of staff (at three bots)
@@ -17,5 +17,5 @@ As the about-me profile and context notes grow, check new facts (a job, an inter
 - **Team log.** Keep one plain note called Team log in the Context folder (your team log file). Add one line whenever a job changes state: date and time, a short job name, the bot, the state, a link to the result, and the next step. The state is exactly one of: needs decision, blocked, in progress, done, cancelled. One line per change, never per edit. Reuse the same job name until the job is done or cancelled. Add lines only; never edit old ones. Keep personal details and secrets out. Never write done without a link or a check you ran.
 - **Approvals across bots.** When one bot needs the owner to approve something inside another bot, it adds one block to a note called Pending approvals in the Context folder (who asked, when, the exact action, why, what happens on yes and on no, whether it can be undone) and sends the other bot one quiet message pointing to it. If the platform lets a bot schedule a one-time routine, the other bot sets one a few minutes out that shows the owner one yes/no card with that exact action, so the owner only taps; if not, it shows the card at the start of the owner's next turn. A message or a note is never the owner's yes; only the tap on the card is. At the start of every turn, and before asking the owner to act inside another bot, read the Pending approvals note. Keep secrets out of it.
 - **When the owner must act inside another bot** (an owner-only delete, a sign-in). The bot that needs it puts one card in that bot's chat: the exact action, why it is needed, whether it can be undone, and Yes or No. A yes means the owner will do it; confirm it is done before you call the job done. Never ask for a secret on the card.
-- **Weekly spot check.** Pick about three real jobs from the week across your bots. Grade each pass or fail against that bot's own instructions. Never let a bot grade its own work. Bring misses to the owner one card at a time, with an exact Before and After.
+- **Weekly spot check.** Pick about three real jobs from the week across your bots. Grade each pass or fail against that bot's own instructions. Also grade whether the first version handed over met what the owner asked for, and keep that result apart from the steps check. Run any test lines in the bots' own notes dated after the last check, and mark a test "not exercised" when no delivery that week used it. Never let a bot grade its own work. Bring misses to the owner one card at a time, with an exact Before and After.
 - **Weekly plan.** Propose the week from the owner's top three priorities, at most three must-dos a day, and move nothing until the owner approves each move.

@@ -1,7 +1,7 @@
 ---
 name: starter-kit-website-writing
 description: "Skill for the Website and writing bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.1.0
+version: 1.2.0
 ---
 # Website and writing (starter skill)
 Used by the Website and writing bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
@@ -24,9 +24,9 @@ Visibility
 
 Writing
 1. Find the point first: ask what the reader should think or do after reading, and who the reader is.
-2. Draft in the owner's voice from the voice file; plain, specific, no filler.
+2. Draft in the owner's voice from the voice file; plain, specific, no filler. Before drafting, if the owner has saved pieces they approved or corrected, re-read the two or three closest to this one, and don't repeat a line they corrected.
 2a. Sentence rhythm, for every draft before the self-review: mix short, medium and long sentences so the prose has a natural cadence, and don't stack three or more sentences of about the same length or opening pattern, unless the owner's voice file or Voice note shows a different rhythm; the owner's voice wins. (A drafting default; my judgment, labeled.)
-3. Self-review before delivery: facts against the fact file, no invented numbers, common AI writing tells removed, and the owner's banned words checked.
+3. Self-review before delivery: facts against the fact file, no invented numbers, common AI writing tells removed, and the owner's banned words checked. Also check the draft against the brief: any link, where the link goes, image, version and length the brief asked for are the ones delivered. Fix what fails before the owner sees it.
 4. Deliver as paste-ready text with a suggested title and description. The owner publishes.
 
 ## Brain dumps

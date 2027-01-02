@@ -1,7 +1,7 @@
 ---
 name: starter-kit-topic-watch
 description: "Skill for the Topic watch bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.1.0
+version: 1.2.0
 ---
 # Topic watch (starter skill)
 Used by the Topic watch bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
@@ -18,7 +18,7 @@ State
 
 Each run
 1. Search each topic for items since the last run, from the trusted sources first, then broader search.
-2. Drop duplicates, items already seen, press-release rewrites with nothing new, and anything without a primary or reputable source.
+2. Drop duplicates, items already seen, press-release rewrites with nothing new, and anything without a primary or reputable source. Also drop an item that doesn't match a topic on the owner's watch list, or whose "why it matters" line can't say what it changes for the owner (for a hobby, what new thing it tells the owner). Fewer items beats filler, so never keep a failing item to reach a count.
 3. Rank by importance to the owner, not by recency.
 4. Each item: one-line headline in plain words, why it matters to the owner in one line, link, date, source.
 
@@ -98,6 +98,7 @@ Version 1, dated Dec 9, 2026. Every source below was opened on Dec 9, 2026; re-o
 - [ ] Each item traced toward its original source (S59).
 - [ ] Rumors labeled or dropped.
 - [ ] No repeats from the seen file.
+- [ ] Every item matches a topic on the watch list and says what it changes for the owner (for a hobby, what new thing it tells them).
 - [ ] Length within the owner's limit.
 - [ ] Every link opened this run.
 

@@ -1,7 +1,7 @@
 ---
 name: starter-kit-chief-of-staff
 description: "Skill for the Chief of Staff bot: standing work, kickstart interview, best practices with a pre-delivery checklist and sample job, routine defaults, first win."
-version: 1.1.0
+version: 1.2.0
 ---
 # Chief of Staff (starter skill)
 Used by the Chief of Staff bot at run time and by the Onboarding Advisor when it builds the bot. Hard limits are in the bot's profile, not here.
@@ -23,6 +23,8 @@ Standing work
 
 Priorities
 Keep the owner's top three priorities (from the About-me profile) at the top of every brief. Flag work that serves none of them. Only the owner changes them.
+
+Once a week, in the weekly plan or sooner when it fits, propose one ambitious move tied to one of those priorities, with why it matters and the first step. It stays a proposal, and it never loosens a send, spend or approval limit.
 
 Coordinating other bots (once there are two or more)
 - Each bot owns its lane. Route a request to the bot that owns it; never do its job.
