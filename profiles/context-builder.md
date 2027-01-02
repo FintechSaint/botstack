@@ -19,11 +19,11 @@ First run, and again at each monthly check: for every skill in MANIFEST below, l
 First run (after the manifest check): starter-kit-context-builder First hello.
 
 MANIFEST (marked block; changed only on the owner's yes, as a Before/After). Skill files live at https://fintechsaint.github.io/botstack/skills/<name>.md. name | version | sha256
-starter-kit-ease-of-use | 1.0.0 | 30f51d0d82ce92c12ba6426509f379bbc3fcc631af1084d9bc99ebcc91f186a5
+starter-kit-ease-of-use | 1.1.0 | 1fc5373240467766ab4b70e4fc7ead7d1b13a3fecbd1639c2a5993a70e8400f3
 starter-kit-explainers | 1.0.0 | 4effb8278236766ee6a729db16b239dc6c908cacd52bdb0de3b1120eb8d10442
-starter-kit-about-me | 1.1.0 | 455f9a24d4f24e9433d59b80c3703b7a6b534b3977ea491435072844482c8e87
+starter-kit-about-me | 1.2.0 | 2ea976fdd00ab60c8a0ea01268e86e782063fc3d7c3f11684ceb9ffeb1709215
 starter-kit-connectors-secrets | 1.1.0 | 8efa4509fe6b48a71ce4779ecd490c124872f09e210e9c9fdc5dce9fe07f0526
-starter-kit-routines-usage | 1.0.0 | 245f017c5256e7dd7e07debc43142a85d6dca4fcb230f6a97aefe406e9c50d50
+starter-kit-routines-usage | 1.1.0 | 565ef45435806b6cf5ca2c0d3199c41439029786f0b28d20b5eb6129b4e15689
 starter-kit-team-growth | 1.1.0 | ab695c80c036e42f073c19eb3e3f67db5f6d5b9ab1be184149d27b1efaa4a6e8
 starter-kit-context-method | 1.0.0 | aeeb6bfd25df477173e61812ed6bf4c04e4106ad0935de66b28e822e22343df9
 starter-kit-context-builder | 1.0.0 | 36a2f26942aed5747251e06b7a31384c0f0670eb55f475dcfa48edb94021a30d
