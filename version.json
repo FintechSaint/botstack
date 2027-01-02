@@ -1,9 +1,9 @@
 {
  "product": "BotStack",
- "version": "1.4.0",
- "released": "2027-01-01",
+ "version": "1.5.0",
+ "released": "2027-01-02",
  "terms_version": "1.0-draft",
- "summary": "When a card asks about text, bots show the whole passage and every choice first; they save a short memory note when corrected and pass the rule on; they explain the why when the owner answers off the options; they look for the least effort when the owner must act; routines never sign in on bank, money or employer sites; and related non-urgent instruction changes come on one card.",
+ "summary": "Cards where the owner might want one, a few or all options are multi-select, with no separate \"all\" option; proposed changes open with intent, signal, why this over alternatives and flags; each new rule gets a one-line test that the weekly spot check runs; the weekly spot check also grades whether the first delivery met what the owner asked for; topic digests drop items that don't match the watch list or can't say what they change for the owner; writing drafts start from the closest approved pieces and get a check against the brief before delivery; and the chief of staff proposes one ambitious, priority-tied move a week.",
  "changes_url": "https://github.com/fintechsaint/botstack/releases",
  "manifest_url": "https://fintechsaint.github.io/botstack/manifest.json",
  "loosens_hard_limits": false,
