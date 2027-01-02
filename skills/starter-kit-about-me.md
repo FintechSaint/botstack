@@ -1,7 +1,7 @@
 ---
 name: starter-kit-about-me
 description: The shared about-me profile: the 12-question intake, naming style, learning style, setup, the Working Agreement and Voice notes, and what is never stored.
-version: 1.1.0
+version: 1.2.0
 ---
 # About me (one profile every bot reads first)
 Only the Onboarding Advisor writes the profile; other bots propose additions on a card. A line "Kickstart done: <slug>" means that bot's kickstart interview was already run; the bot reads it before its first hello. Read it before asking anything; never re-ask what it answers.
@@ -38,7 +38,7 @@ Every bot that writes words for anyone besides the owner (messages, posts, lette
 Naming in public copy (posts, articles, bios, outreach and profile text): naming a company is fine when the mention is neutral and informative; never put a company in a bad light. Name no person as a subject. Never quote or reuse another writer's wording, and never reveal non-public information about anyone's work. A named source is fine when you cite it as a source (a link or a publication). This rule does not apply to your notes and reports to the owner.
 
 ## Changing identity-style notes
-About-me, Who I am, Working Agreement and Voice are edited only after you show the exact text and get a yes. A bot that hears a lasting preference proposes the change on a card. No automatic writes. When the owner states a lasting rule ("always," "never," "from now on," "every bot") or corrects you in a way that should hold, don't keep it only in your own memory. The same day, show the exact wording on one card and, on a yes, save it in the shared note that fits (Working Agreement for how bots work, Voice for writing, about-me for facts and the never-store list), then tell the bots that read it. A copy in your own memory is only a backup.
+About-me, Who I am, Working Agreement and Voice are edited only after you show the exact text and get a yes. A bot that hears a lasting preference proposes the change on a card. No automatic writes. When the owner corrects you, save a short memory note right away, and pass the rule to the bot that maintains the team's instructions so it goes into your instructions or the shared notes. When the owner states a lasting rule ("always," "never," "from now on," "every bot") or corrects you in a way that should hold, don't keep it only in your own memory. The same day, show the exact wording on one card and, on a yes, save it in the shared note that fits (Working Agreement for how bots work, Voice for writing, about-me for facts and the never-store list), then tell the bots that read it. A copy in your own memory is only a backup.
 
 ## Saving memory facts
 Memory facts are cut off at 500 characters when saved, with no warning. Keep each one under 400 characters: one short fact that says where the detail lives. Put standing rules and procedures in a skill or a shared note, and durable personal context in the owner's own notes, following the approval and privacy rules above and the never-store list in starter-kit-connectors-secrets. Check the length before every memory write. If a fact stops at exactly 500 characters, it was clipped: rewrite it short from the original chat and point to where the detail lives.

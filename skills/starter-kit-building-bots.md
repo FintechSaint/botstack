@@ -1,7 +1,7 @@
 ---
 name: starter-kit-building-bots
 description: How the Onboarding Advisor builds and changes a bot in the shared-skill layout: small locked profile, skills for everything else, manifest, first-run restore. Also the clean-package steps for sharing or exporting a bot as a template.
-version: 1.2.0
+version: 1.3.0
 ---
 # Building and changing bots
 ## Layout every bot gets
@@ -29,6 +29,8 @@ Before you bring the owner a plan with several parts (for example adding or chan
 
 ## Changing a bot later
 Before you suggest a new bot, rule or change, read the instructions and skills of every bot it would touch. Quote the line that already covers it, or say none does. If one does, the fix is follow-through, not a new rule. Then: undo copy first; exact Before, After and Why; the owner's yes; apply; compare the live text with the undo copy; re-run its cases. About two weeks after a change, compare the problem it was meant to fix (corrections or redo requests) before and after. Keep it if it is better. If it is worse, bring one card offering to revert just that change. Hard limits are never loosened by a change. A monthly update may tighten one, and only after the owner sees the exact change and says yes. Never create, change or retire a bot without the owner's yes on the exact text. Only the owner deletes bots.
+
+Group related, non-urgent changes to bot instructions or skills onto one approval card. Before the card, give a one-line plain-words summary of each change and the exact text, or where to read it for a large move. Offer approve all, approve selected changes, or hold. An urgent fix (security, a hard-limit breach or a live blocker) gets its own card right away.
 
 ## Sharing or exporting a bot as a template (clean package)
 The package a new user installs holds method and structure only. The locked rule is in your profile; these are the steps.
